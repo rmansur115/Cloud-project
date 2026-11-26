@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lahza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="logo">Lahza</h1>
+    <button class="icon-btn" id="openUpload" aria-label="Yangi post">＋</button>
+  </header>
+
+  <main id="view"></main>
+
+  <nav class="bottombar">
+    <button class="icon-btn" data-route="feed" aria-label="Lenta">⌂</button>
+    <button class="icon-btn" data-route="explore" aria-label="Qidiruv">⌕</button>
+    <button class="icon-btn" id="openUpload2" aria-label="Yangi post">⊕</button>
+    <button class="icon-btn" data-route="profile" aria-label="Profil">☺</button>
+  </nav>
+
+  <dialog id="uploadDialog">
+    <form id="uploadForm" method="dialog">
+      <h2>Yangi post</h2>
+      <label class="drop">
+        <input type="file" id="fileInput" accept="image/*" required>
+        <img id="preview" alt="" hidden>
+        <span id="dropText">Rasm tanlang</span>
+      </label>
+      <textarea id="captionInput" rows="3" placeholder="Izoh yozing..."></textarea>
+      <div class="row">
+        <button type="button" id="cancelUpload" class="btn ghost">Bekor qilish</button>
+        <button type="submit" class="btn">Ulashish</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="storyDialog">
+    <div class="story-view" id="storyView"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

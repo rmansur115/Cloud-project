@@ -1,0 +1,123 @@
+:root {
+  --bg: #fafafa;
+  --card: #ffffff;
+  --text: #1c1c1e;
+  --muted: #8e8e93;
+  --line: #e5e5ea;
+  --accent: #ff5a36;
+  --accent2: #7b3fe4;
+  --like: #ff2d55;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0c0e;
+    --card: #17171a;
+    --text: #f2f2f7;
+    --muted: #8e8e93;
+    --line: #2c2c30;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding: 56px 0 64px;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+
+.topbar, .bottombar {
+  position: fixed; left: 0; right: 0; z-index: 10;
+  display: flex; align-items: center;
+  background: var(--card); border-color: var(--line);
+}
+.topbar { top: 0; height: 56px; padding: 0 16px; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.bottombar { bottom: 0; height: 56px; justify-content: space-around; border-top: 1px solid var(--line); }
+.logo {
+  margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.5px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.icon-btn { background: none; border: 0; font-size: 26px; padding: 6px 10px; line-height: 1; }
+.icon-btn.active { color: var(--accent); }
+
+main { max-width: 470px; margin: 0 auto; }
+
+/* Stories */
+.stories { display: flex; gap: 14px; overflow-x: auto; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.story { flex: 0 0 auto; text-align: center; font-size: 12px; background: none; border: 0; padding: 0; }
+.story .ring {
+  width: 66px; height: 66px; border-radius: 50%; padding: 3px;
+  background: linear-gradient(45deg, var(--accent), var(--accent2));
+}
+.story.seen .ring { background: var(--line); }
+.story .ring .avatar { display: grid; width: 100%; height: 100%; border: 3px solid var(--card); font-size: 22px; }
+.story span { display: block; margin-top: 4px; max-width: 66px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.avatar {
+  display: inline-grid; place-items: center; border-radius: 50%;
+  color: #fff; font-weight: 700; width: 32px; height: 32px; font-size: 14px; flex: 0 0 auto;
+}
+
+/* Posts */
+.post { background: var(--card); border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.post-head { display: flex; align-items: center; gap: 10px; padding: 10px 14px; font-weight: 600; }
+.post-head .time { margin-left: auto; color: var(--muted); font-weight: 400; font-size: 13px; }
+.post-img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: var(--line); user-select: none; }
+.post-actions { display: flex; gap: 4px; padding: 6px 8px 0; }
+.post-actions .icon-btn { font-size: 24px; }
+.post-actions .save { margin-left: auto; }
+.liked { color: var(--like); }
+.post-body { padding: 4px 14px 12px; font-size: 14px; }
+.post-body .likes { font-weight: 600; margin-bottom: 4px; }
+.post-body p { margin: 4px 0; }
+.post-body b { margin-right: 6px; }
+.comments-toggle { background: none; border: 0; color: var(--muted); padding: 0; margin: 4px 0; }
+.comment-form { display: flex; border-top: 1px solid var(--line); }
+.comment-form input { flex: 1; border: 0; background: transparent; color: var(--text); padding: 12px 14px; font: inherit; outline: none; }
+.comment-form button { background: none; border: 0; color: var(--accent); font-weight: 600; padding: 0 14px; }
+.comment-form button:disabled { opacity: .4; }
+
+.heart-pop {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-size: 96px; color: #fff; pointer-events: none;
+  animation: pop .8s ease forwards; text-shadow: 0 4px 20px rgba(0,0,0,.3);
+}
+@keyframes pop { 0% { transform: scale(0); opacity: 0 } 30% { transform: scale(1.2); opacity: 1 } 100% { transform: scale(1); opacity: 0 } }
+.img-wrap { position: relative; }
+
+/* Explore / grid */
+.search { width: calc(100% - 32px); margin: 12px 16px; padding: 10px 14px; border-radius: 10px; border: 0; background: var(--line); color: var(--text); font: inherit; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+.grid img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; cursor: pointer; }
+
+/* Profile */
+.profile-head { display: flex; align-items: center; gap: 24px; padding: 20px 16px; }
+.profile-head .avatar { width: 84px; height: 84px; font-size: 34px; }
+.stats { display: flex; gap: 20px; text-align: center; }
+.stats b { display: block; font-size: 18px; }
+.bio { padding: 0 16px 16px; font-size: 14px; }
+.bio .name { font-weight: 600; }
+.empty { text-align: center; color: var(--muted); padding: 48px 16px; }
+
+/* Dialogs */
+dialog { border: 0; border-radius: 14px; padding: 0; background: var(--card); color: var(--text); width: min(420px, calc(100% - 32px)); }
+dialog::backdrop { background: rgba(0,0,0,.6); }
+#uploadForm { padding: 18px; display: grid; gap: 12px; }
+#uploadForm h2 { margin: 0; font-size: 18px; text-align: center; }
+.drop { display: grid; place-items: center; aspect-ratio: 1; border: 2px dashed var(--line); border-radius: 10px; overflow: hidden; cursor: pointer; color: var(--muted); }
+.drop input { display: none; }
+.drop img { width: 100%; height: 100%; object-fit: cover; }
+textarea { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 10px; background: transparent; color: var(--text); font: inherit; resize: vertical; }
+.row { display: flex; gap: 8px; justify-content: flex-end; }
+.btn { border: 0; border-radius: 8px; padding: 9px 16px; background: var(--accent); color: #fff; font-weight: 600; }
+.btn.ghost { background: var(--line); color: var(--text); }
+
+#storyDialog { width: min(420px, 100%); background: #000; }
+.story-view { position: relative; aspect-ratio: 9/16; max-height: 90vh; }
+.story-view img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.story-view .bar { position: absolute; top: 8px; left: 8px; right: 8px; height: 3px; background: rgba(255,255,255,.35); border-radius: 2px; overflow: hidden; }
+.story-view .bar i { display: block; height: 100%; background: #fff; width: 0; animation: fill 4s linear forwards; }
+.story-view .who { position: absolute; top: 20px; left: 12px; display: flex; align-items: center; gap: 8px; color: #fff; font-weight: 600; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+@keyframes fill { to { width: 100% } }
