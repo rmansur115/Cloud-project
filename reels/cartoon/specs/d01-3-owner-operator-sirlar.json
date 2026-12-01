@@ -1,0 +1,70 @@
+{
+ "slug": "d01-3-owner-operator-sirlar",
+ "handle": "@mviperson_us",
+ "cover_t": 2.2,
+ "music_seed": 3,
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "kicker": "🚛 Owner-operatorlar uchun",
+   "big": "Ko’proq foyda",
+   "accent": "QOLDIRISH",
+   "small": "uchun 5 ta sir 🤫"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 1,
+   "icon": "🚫",
+   "title": "Bo’sh mil",
+   "text": "Deadhead: $2.50/mil yuk + 150 mil bo’sh = aslida $2.17/mil",
+   "sticker": "−$0.33/mil"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 2,
+   "icon": "📅",
+   "title": "Oldindan toping",
+   "text": "Yukni tushirmasdan oldin keyingisini band qiling: 100–200 mil oldindan",
+   "sticker": "kutish yo’q"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 3,
+   "icon": "⛽",
+   "title": "Yoqilg’ini tejang",
+   "text": "Sekinroq yuring, gaz va tormozni tekis bosing, shina bosimini tekshiring",
+   "sticker": "+MPG"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 4,
+   "icon": "🔥",
+   "title": "Bekor yurgizmang",
+   "text": "Turib qolganda motorni o’chiring: idling yiliga bir necha ming dollar yoqilg’i yeydi",
+   "sticker": "$$$"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 5,
+   "icon": "🗺️",
+   "title": "To’g’ri joy tanlang",
+   "text": "Yuk kam kichik shaharlarga emas, yuk ko’p katta hublarga boring",
+   "sticker": "hub = yuk"
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "big": "Yana qanday",
+   "accent": "sir bor? 🤔",
+   "small": "Commentda yozing 👇",
+   "pill": "🚛 60 kun yo’lda — obuna bo’ling 🔔",
+   "note": "Manba: FreightWaves, O Trucking, Overdrive (2026)."
+  }
+ ]
+}

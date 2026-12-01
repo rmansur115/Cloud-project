@@ -1,0 +1,70 @@
+{
+ "slug": "d01-1-pul-topish-5-yol",
+ "handle": "@mviperson_us",
+ "cover_t": 2.2,
+ "music_seed": 1,
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "kicker": "🇺🇸 Amerikada truck hayoti",
+   "big": "Truckchi qanday qilib",
+   "accent": "KO’PROQ PUL",
+   "small": "topadi? 💰"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 1,
+   "icon": "🧪",
+   "title": "Hazmat + Tanker",
+   "text": "Xavfli va suyuq yuk tashisangiz, oddiy reysdan taxminan 20% ko’proq to’lashadi",
+   "sticker": "+20%"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 2,
+   "icon": "👥",
+   "title": "Team bo’ling",
+   "text": "Truck deyarli to’xtamaydi: mil ko’p bo’lsa, pul ham ko’p",
+   "sticker": "x2 mil"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 3,
+   "icon": "🚗",
+   "title": "Maxsus trailer",
+   "text": "Car hauler, flatbed va reefer odatda dry vandan ko’proq to’laydi",
+   "sticker": "$$$"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 4,
+   "icon": "⏱️",
+   "title": "Detention puli",
+   "text": "Yuk kutsangiz, odatda 2 soatdan keyin soatiga $15–25. Kompaniyangizdan so’rang!",
+   "sticker": "$15–25/soat"
+  },
+  {
+   "type": "tip",
+   "dur": 4.6,
+   "n": 5,
+   "icon": "🏆",
+   "title": "Bonuslar",
+   "text": "Xavfsiz haydash, yoqilg’i tejash va do’st olib kelish uchun bonus beriladi",
+   "sticker": "+bonus"
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "big": "Siz qaysi birini",
+   "accent": "qilyapsiz? 🤔",
+   "small": "Commentda yozing 👇",
+   "pill": "🚛 60 kun yo’lda — obuna bo’ling 🔔",
+   "note": "Manba: FreightWaves, Geotab, O Trucking (2026). Raqamlar kompaniyaga qarab farq qiladi."
+  }
+ ]
+}

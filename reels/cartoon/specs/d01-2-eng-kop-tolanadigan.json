@@ -1,0 +1,72 @@
+{
+ "slug": "d01-2-eng-kop-tolanadigan",
+ "handle": "@mviperson_us",
+ "cover_t": 2.2,
+ "music_seed": 2,
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "kicker": "🇺🇸 2026-yil",
+   "big": "Amerikada eng ko’p",
+   "accent": "PUL",
+   "small": "to’lanadigan truck ishlari 🚛"
+  },
+  {
+   "type": "list",
+   "dur": 8.0,
+   "title": "Yiliga taxminan:",
+   "rows": [
+    [
+     "🏗️",
+     "Oversize / heavy haul",
+     "$100k+"
+    ],
+    [
+     "🚗",
+     "Car hauler",
+     "$80–120k"
+    ],
+    [
+     "🛢️",
+     "Hazmat tanker",
+     "$75–110k"
+    ],
+    [
+     "🪵",
+     "Flatbed",
+     "$70–95k"
+    ],
+    [
+     "❄️",
+     "Reefer",
+     "$55–90k"
+    ],
+    [
+     "📦",
+     "Dry van",
+     "$55–75k"
+    ]
+   ],
+   "note": "Manbalar har xil raqam beradi, bu taxminiy"
+  },
+  {
+   "type": "tip",
+   "dur": 5.0,
+   "n": "?",
+   "icon": "🤔",
+   "title": "Nega ko’proq?",
+   "text": "Xavf va mahorat: zanjirlash, brezent yopish, maxsus ruxsatnomalar, qo’shimcha ish",
+   "sticker": "mahorat = $"
+  },
+  {
+   "type": "cta",
+   "dur": 5.0,
+   "big": "Siz qaysi trailerda",
+   "accent": "ishlaysiz? 🤔",
+   "small": "Commentda yozing 👇",
+   "pill": "🚛 60 kun yo’lda — obuna bo’ling 🔔",
+   "note": "Manba: FreightWaves va boshqa saytlar (2026). Raqamlar taxminiy."
+  }
+ ]
+}
